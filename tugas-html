@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <h1 style="color:red"><u>DATA DIRI</u></h1>
+</head>
+<body>
+    <u><h2>DATA DIRI</h2></u>
+    <form action="" method="post">
+    <!-- Bagian Akun -->
+    <fieldset>
+    <legend>Akun</legend>
+    <table>
+    <tr>
+    <td><label for="username">Username</label></td>
+    <td><input type="text" id="username" name="username"></td>
+    </tr>
+    <tr>
+    <td><label for="password">Password</label></td>
+    <td><input type="password" id="password" name="password" placeholder="Password Max 5 Karakter"></td>
+    </tr>
+    <tr>
+    <td><label for="confirm">Konfirmasi Password</label></td>
+    <td><input type="password" id="confirm" name="confirm"></td>
+    </tr>
+    </table>
+    </fieldset>
+
+    <!-- Bagian Biodata -->
+    <fieldset>
+    <legend>Data Diri</legend>
+    <table>
+    <tr>
+    <td><label for="nama">Nama</label></td>
+    <td><input type="text" id="nama" name="nama"></td>
+    </tr>
+    <tr>
+    <td>Jenis Kelamin</td>
+    <td>
+        <input type="radio" id="laki" name="gender" value="Laki-laki">
+        <label for="laki">Laki-laki</label>
+        <input type="radio" id="perempuan" name="gender" value="Perempuan">
+        <label for="perempuan">Perempuan</label>
+    </td>
+    
+    </tr>
+    <tr>
+
+    <td>Genre Musik yang Disukai</td>
+    <td>
+        <input type="checkbox" id="Klasik" name="info" value="Klasik">
+        <label for="Klasik">Klasik</label><br>
+        <input type="checkbox" id="Jazz" name="info" value="Jazz">
+        <label for="Jazz">Jazz</label><br>
+        <input type="checkbox" id="Pop" name="info" value="Pop">
+        <label for="Pop">Pop</label><br>
+        <input type="checkbox" id="R&B" name="info" value="R&B">
+        <label for="R&B">R&B</label><br>
+        <input type="checkbox" id="Hip Hop" name="info" value="Hip Hop">
+        <label for="Hip Hop">Hip Hop</label>
+                        
+    </td>
+    </tr>
+    <tr>
+    <td><label for="prodi">Program Studi</label></td>
+    <td>
+    <select id="prodi" name="prodi">
+        <option value="TI">Teknik Informatika</option>
+        <option value="SI">Sistem Informasi</option>
+        <option value="MI">Manajemen Informatika</option>
+    </select>
+    </td>
+    </tr>
+    <tr>
+    <td><label for="alamat">Alamat</label></td>
+    <td><textarea id="alamat" name="alamat" rows="4" cols="30"></textarea></td>
+    </tr>
+    </table>
+    </fieldset>
+
+    <!-- Tombol -->
+    <br>
+        <input type="submit" value="Daftar">
+        <input type="reset" value="Reset">
+    </form>
+
+</body>
+</html>
